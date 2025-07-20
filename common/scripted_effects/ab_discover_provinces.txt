@@ -232,9 +232,9 @@ ab_iranian_tech_group_discover_provinces_effect = {
 		1788 = {
 			discover_country = PREV
 		}
-		1341 = {
-			discover_country = PREV
-		}
+		#1341 = {
+		#	discover_country = PREV
+		#}
 		1619 = {
 			discover_country = PREV
 		}
@@ -439,9 +439,9 @@ ab_iranian_tech_group_discover_provinces_effect = {
 		1566 = {
 			discover_country = PREV
 		}
-		1342 = {
-			discover_country = PREV
-		}
+		#1342 = {
+		#	discover_country = PREV
+		#}
 		#1611 = {
 		#	discover_country = PREV
 		#}
