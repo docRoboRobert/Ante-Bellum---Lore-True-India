@@ -260,44 +260,56 @@ cossack_ideas = {
 
 berber_ideas = {
 	start = {
-		naval_attrition = -0.25
+		leader_land_manuever = 1
 		land_morale = 0.1
 	}
 	
 	bonus = {
-		global_trade_power = 0.10
+		hostile_attrition = 1
 	}
 	
 	trigger = {
-		culture_group = maghrebi
+		OR = {
+			culture_group = maghrebi
+			culture_group = berber_group
+		}
+		NOT = {
+			OR = {
+				was_tag = MRN
+				tag = MRN
+			}
+		}
 	}
 	free = yes
 	
-	ber_barbary_pirates = {
-		naval_forcelimit_modifier = 0.25
+	berber_first = { # Sons of the Desert
+		land_attrition = -0.15
+		reinforce_speed = 0.15
 	}
-	desert_warfare = {
-		hostile_attrition = 1
+	berber_second = { # Makhzan tribes
+		cavalry_cost = -0.10
 	}
-	trans_saharan_trade = {
+	trans_saharan_trade = { 
 		trade_efficiency = 0.1
 		caravan_power = 0.2
 	}
-	corsairs = {
-		navy_tradition = 1
-		privateer_efficiency = 0.10
+	berber_fourth = { #date palms
+		production_efficiency = 0.10
 	}
 	tuareg_cavalry = {
 		cavalry_power = 0.10
 		loot_amount = 0.10
 	}
-	dual_diplomacy = {
-		diplomatic_upkeep = 1
+	berber_sixth = { #Saqiya Waterworks
+		development_cost = -0.10
 	}
-	brothers_barbarossa = {
-		galley_power = 0.20
+	berber_seventh = { #Desert Sufis
+		tolerance_own = 2
+		# AB [[[
+		monthly_piety = -0.001
+		# ]]]
 	}
-}	
+}
 
 
 rajput_ideas = {

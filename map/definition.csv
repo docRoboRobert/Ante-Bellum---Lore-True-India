@@ -4974,7 +4974,7 @@ province;red;green;blue;x;x
 4973;41;187;139;Ciechanow;x
 4974;169;252;0;Ratne;x
 4975;86;185;10;Capua;x
-4976;179;77;208;Apenines;x
+4976;179;77;208;Apennines;x
 4977;28;170;227;Eisenstadt;x
 4978;119;65;81;Liberec;x
 4979;254;63;103;Pozega;x
@@ -5203,52 +5203,52 @@ province;red;green;blue;x;x
 5202;158;154;79;Paropamisus;x
 5203;158;241;255;Lower Don;x
 5204;211;236;255;Lower Volga;x
+5211;238;231;111;Layoun;x
+5212;87;231;99;Al Mahbes;x
+5213;88;99;111;Tindouf;x
+5214;90;150;210;Oum el Assel;x
+5215;90;110;230;Tabelbala;x
+5216;23;232;187;Bechar;x
+5217;93;176;221;Tamentit;x
+5218;220;203;239;Tell Atlas;x
 5209;240;21;172;Elba;x
 5210;151;124;213;Grosseto;x
 5205;144;78;208;Apennines;x
 5206;137;78;208;Sumava;x
 5207;136;78;208;Krusne;x
 5208;135;78;208;Krkonose;x
-5211;43;185;255;Makir Lake;x
-5212;89;240;252;King Julian Sea;x
-5213;85;153;107;Kamari;x
-5214;116;196;55;Uilur;x
-5215;61;107;56;Habatal;x
-5216;137;158;86;Starr Desert;x
-5217;171;83;40;Pitat;x
-5218;105;110;171;Mauricat;x
-5219;130;171;97;Heemann;x
-5220;62;79;122;Mansaran;x
-5221;114;105;186;Quertat;x
-5222;194;100;167;Leith;x
-5223;49;194;85;Laith;x
-5224;117;127;194;Zuktart;x
-5225;161;45;93;Chavapar;x
-5226;39;186;114;Mort Range;x
-5227;120;150;242;Videsh Valley;x
-5228;88;242;57;Chewy;x
-5229;218;255;218;Darinarap;x
-5230;158;181;93;Ouriya;x
-5231;54;97;181;Tugalkart;x
-5232;121;181;97;Udajian;x
-5233;252;144;227;Rurarkot;x
-5234;230;252;194;Deeztnut;x
-5235;4;152;252;Serpent Islands;x
-5236;158;223;255;Leppard Coast;x
-5237;148;210;232;Parman Lagoon;x
-5238;88;191;247;Kumarian Sea;x
-5239;142;247;245;Laurian Approach;x
-5240;134;252;233;Timuran Channel;x
-5241;127;204;217;Outer Malarenes;x
-5242;240;223;47;Manasera;x
-5243;66;240;18;Barahates;x
-5244;94;63;240;Arastora;x
-5245;240;167;190;Lullarvat;x
-5246;240;56;141;Dagger Bar;x
-5247;133;61;181;Tiger Spray;x
-5248;131;181;168;Hyrbera;x
-5249;44;181;95;Kararura Ridge;x
-5250;93;117;181;Jatu Ridge;x
+5219;197;140;170;Antilebanon;x
+5220;197;140;171;Addahnaone;x
+5221;197;140;172;Addahnatwo;x
+5222;197;140;173;Annafud;x
+5223;197;140;174;Syriandesert;x
+5224;3;120;91;Mashdubah;x
+5225;157;38;114;Annasifah;x
+5226;183;34;22;Alukhaydir;x
+5227;121;28;154;Samira;x
+5228;71;108;192;Assuaybah;x
+5229;82;177;126;Mawqaq;x
+5230;59;88;128;Jubbah;x
+5231;179;102;0;Linah;x
+5232;255;25;90;Jarrarah;x
+5233;184;59;128;Almaslum;x
+5234;212;38;173;Aluyaynah;x
+5235;156;156;198;Khurays;x
+5236;190;207;97;Rif;x
+5237;125;1;95;Taza;x
+5238;8;134;126;Boulemane;x
+5239;248;249;145;Lbayed;x
+5240;160;151;95;Antiatlas;x
+5241;42;72;32;Tahart;x
+5242;42;68;192;Gbilli;x
+5243;147;133;60;Qatrun;x
+5244;146;132;60;Ghat;x
+5245;145;132;60;Insaleh;x
+5246;144;132;60;Awjila;x
+5247;143;132;60;Tazirbu;x
+5248;143;131;60;Jawf;x
+5249;189;31;192;Turbat;x
+5250;188;132;192;Manihor;x
 5251;181;102;44;Aalan Ridge;x
 5252;114;181;89;Zao Ridge;x
 5253;252;198;11;Pauk Spray;x
@@ -5386,3 +5386,43 @@ province;red;green;blue;x;x
 5385;133;203;234;Kutat Bay;x
 5386;127;176;255;Sargarart;x
 5387;117;235;255;Bhatar Coast;x
+5388;43;185;255;Makir Lake;x
+5389;89;240;252;King Julian Sea;x
+5390;85;153;107;Kamari;x
+5391;116;196;55;Uilur;x
+5392;61;107;56;Habatal;x
+5393;137;158;86;Starr Desert;x
+5394;171;83;40;Pitat;x
+5395;105;110;171;Mauricat;x
+5396;130;171;97;Heemann;x
+5397;62;79;122;Mansaran;x
+5398;114;105;186;Quertat;x
+5399;194;100;167;Leith;x
+5400;49;194;85;Laith;x
+5401;117;127;194;Zuktart;x
+5402;161;45;93;Chavapar;x
+5403;39;186;114;Mort Range;x
+5404;120;150;242;Videsh Valley;x
+5405;88;242;57;Chewy;x
+5406;218;255;218;Darinarap;x
+5407;158;181;93;Ouriya;x
+5408;54;97;181;Tugalkart;x
+5409;121;181;97;Udajian;x
+5410;252;144;227;Rurarkot;x
+5411;230;252;194;Deeztnut;x
+5412;4;152;252;Serpent Islands;x
+5413;158;223;255;Leppard Coast;x
+5414;148;210;232;Parman Lagoon;x
+5415;88;191;247;Kumarian Sea;x
+5416;142;247;245;Laurian Approach;x
+5417;134;252;233;Timuran Channel;x
+5418;127;204;217;Outer Malarenes;x
+5419;240;223;47;Manasera;x
+5420;66;240;18;Barahates;x
+5421;94;63;240;Arastora;x
+5422;240;167;190;Lullarvat;x
+5423;240;56;141;Dagger Bar;x
+5424;133;61;181;Tiger Spray;x
+5425;131;181;168;Hyrbera;x
+5426;44;181;95;Kararura Ridge;x
+5427;93;117;181;Jatu Ridge;x

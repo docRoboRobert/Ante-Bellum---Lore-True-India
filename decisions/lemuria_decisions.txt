@@ -7,7 +7,7 @@ country_decisions = {
 		}
 		allow = {
 			any_owned_province = {
-				is_port = yes
+				has_port = yes
 				OR = {
 					area = gulf_of_arabia_area
 					area = basra_area

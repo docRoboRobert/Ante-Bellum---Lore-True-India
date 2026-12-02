@@ -295,7 +295,7 @@ is_subject_other_than_tributary_trigger = { #Ie Tags that cannot conduct indepen
 		tooltip = is_subject_other_than_tributary_trigger_tooltip
 		is_subject = yes
 		NOT = { is_subject_of_type = tributary_state }
-		NOT = { is_subject_of_type = cultural_sphere_of_influence_subject }															 
+		NOT = { is_subject_of_type = cultural_sphere_of_influence_subject }
 	}
 }
 
@@ -305,7 +305,7 @@ is_free_or_tributary_trigger = { #I.e. Tags that can conduct independent diploma
 		OR = {
 			is_subject = no
 			is_subject_of_type = tributary_state
-			is_subject_of_type = cultural_sphere_of_influence_subject												
+			is_subject_of_type = cultural_sphere_of_influence_subject
 		}
 	}
 }
@@ -1135,6 +1135,9 @@ has_holy_order_trigger = {
 				holy_order = latin_templars
 				holy_order = latin_sepulchre
 				holy_order = sweden_order
+				holy_order = diwan_one
+				holy_order = diwan_two
+				holy_order = diwan_three
 				# ]]]
 			}
 		}
@@ -1174,6 +1177,9 @@ has_any_holy_order = {
 			holy_order = latin_templars
 			holy_order = latin_sepulchre
 			holy_order = sweden_order
+			holy_order = diwan_one
+			holy_order = diwan_two
+			holy_order = diwan_three
 			# ]]]
 		}
 	}
@@ -2147,7 +2153,7 @@ has_any_colonist_idea = {
 		has_idea = NZL_pokarekare_ana	#Colonist is in the ambition
 		has_idea = WSI_Colonial_Legacy	#Colonist is in the ambition
 		has_idea = asu_colonialism
-		has_idea = adu_sixth
+					  
 		has_idea = ICE_nationalism	#Colonist is in the ambition
 		has_idea = maj_nusa_tenggara
 		# AB [[[
@@ -2238,6 +2244,9 @@ num_of_completed_idea_groups_adm = {
 		full_idea_group = administrative_ideas
 		full_idea_group = humanist_ideas
 		full_idea_group = infrastructure_ideas
+		# AB [[[
+		full_idea_group = state_governance_ideas
+		# ]]]
 		amount = $amount$
 	}
 }
@@ -2252,6 +2261,11 @@ num_of_completed_idea_groups_dip = {
 		full_idea_group = maritime_ideas
 		full_idea_group = influence_ideas
 		full_idea_group = court_ideas
+		# AB [[[
+		full_idea_group = imperial_ideas
+		full_idea_group = celestial_ideas
+		full_idea_group = globaldomination_ideas
+		# ]]]
 		amount = $amount$
 	}
 }
@@ -2270,6 +2284,9 @@ num_of_completed_idea_groups_mil = {
 		full_idea_group = horde_gov_ideas
 		full_idea_group = plutocracy_ideas
 		full_idea_group = mercenary_ideas
+		# AB [[[
+		full_idea_group = professional_ideas
+		# ]]]
 		amount = $amount$
 	}
 }
@@ -4340,7 +4357,7 @@ has_not_locked_first_tier_reform = {
 	NOT = { has_reform = appanage_reform }
 	NOT = { has_reform = absolutist_france_reform }
 	NOT = { has_reform = celestial_empire }
-	NOT = { has_reform = MIN_celestial_empire }										
+	NOT = { has_reform = MIN_celestial_empire }
 	NOT = { has_reform = kalmar_union }
 	NOT = { has_reform = elective_monarchy }
 	NOT = { has_reform = english_monarchy }
@@ -4376,7 +4393,7 @@ has_not_locked_first_tier_reform = {
 	NOT = { has_reform = self_governing_colony_government }
 	NOT = { has_reform = trade_company_government }
 	NOT = { has_reform = english_parliamentary_republic_government }
-	NOT = { has_reform = papacy_reform }
+	NOT = { tag = PAP }
 	NOT = { has_reform = caliphate_theocracy_reform }
 	NOT = { has_reform = fifth_monarchists_reform }
 	NOT = { has_reform = great_mongol_state_reform }	

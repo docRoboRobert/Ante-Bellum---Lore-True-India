@@ -4,7 +4,7 @@
 culture = bengali
 religion = hinduism
 capital = "Fathabad"
-trade_goods = unknows
+trade_goods = unknown
 hre = no
 base_tax = 1
 base_production = 1

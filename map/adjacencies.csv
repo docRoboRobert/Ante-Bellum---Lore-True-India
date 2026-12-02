@@ -1,31 +1,59 @@
 From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 
+5211;5212;sea;1793;-1;-1;-1;-1;Layoun-AlMahebis
+5213;1127;sea;1793;-1;-1;-1;-1;Tindouf-Tuat
+5214;1127;sea;1793;-1;-1;-1;-1;OumElAssel-Tuat
+5215;5216;sea;1794;-1;-1;-1;-1;Tabelbala-Bechar
+5217;2457;sea;1794;-1;-1;-1;-1;Tamentit-Mzab
 350;2457;sea;1794;-1;-1;-1;-1;Laghouat-Mzab
 2457;2456;sea;1794;-1;-1;-1;-1;Mzab-Touggourt
 2456;2472;sea;1794;-1;-1;-1;-1;Touggourt-Ouargla
 2472;2450;sea;1794;-1;-1;-1;-1;Ouargla-Ghadames
 2456;352;sea;1794;-1;-1;-1;-1;Touggourt-Qafsa
+5217;5245;sea;1794;-1;-1;-1;-1;Tamentit-InSaleh
+5244;5245;sea;1794;-1;-1;-1;-1;Ghat-InSaleh
+5244;2448;sea;1794;-1;-1;-1;-1;Ghat-Fezzan
+5244;2474;sea;1794;-1;-1;-1;-1;Ghat-Tajarhi
+355;5246;sea;1797;-1;-1;-1;-1;Surt-Awjila
+356;5246;sea;1797;-1;-1;-1;-1;Benghazi-Awjila
+4983;5246;sea;1797;-1;-1;-1;-1;Siwah-Awjila
+5246;5247;sea;1795;-1;-1;-1;-1;Awjila-Tazirbu
+5247;5248;sea;1795;-1;-1;-1;-1;Tazirbu-Jawf
+5248;4985;sea;1795;-1;-1;-1;-1;Jawf-Dakla
 4980;2318;sea;4321;3235;1134;3243;1120;Birnahid-Bahiryia
-2327;4272;sea;2334;-1;-1;-1;-1;Maan-AlJawf
-4272;2328;sea;2334;-1;-1;-1;-1;AlJawf-AlUla
-4272;393;sea;2334;-1;-1;-1;-1;AlJawf-JabalShammar
-393;2338;sea;2334;-1;-1;-1;-1;JabalShammar-Hafar
-393;2337;sea;2334;-1;-1;-1;-1;JabalShammar-Buraydah
+5225;4272;sea;2334;-1;-1;-1;-1;AnNasifah-AlJawf
+4272;383;sea;5223;-1;-1;-1;-1;AlJawf-Tabuk
+4272;5230;sea;5221;-1;-1;-1;-1;AlJawf-Jubbah
+5230;2328;sea;5221;-1;-1;-1;-1;Jubbah-AlUla
+5229;384;sea;5221;-1;-1;-1;-1;Mawqaq-Madinah
+5229;2328;sea;5221;-1;-1;-1;-1;Mawqaq-AlUla
+5227;384;sea;5221;-1;-1;-1;-1;Samira-Madinah
+5228;5231;sea;5221;-1;-1;-1;-1;AlSuaybah-Linah
+5228;2337;sea;5221;-1;-1;-1;-1;AlSuaybah-Buraydah
+393;2337;sea;5221;-1;-1;-1;-1;JabalShammar-Buraydah
 1;5004;sea;1255;-1;-1;-1;-1;Stockholm-Sodermanland
 4271;405;sea;2334;-1;-1;-1;-1;Suwayda-Tadmor
 309;313;sea;1262;-1;-1;-1;-1;Olonets-Soroka
-384;2337;sea;2334;-1;-1;-1;-1;Medina-Buraydah
-2330;4273;sea;4276;-1;-1;-1;-1;MadinSulaym-AlKariatan
+2330;5233;sea;4276;-1;-1;-1;-1;MadinSulaym-AlMaslum
+5233;4273;sea;4276;-1;-1;-1;-1;AlMaslum-AlKariatan
+5233;4274;sea;4276;-1;-1;-1;-1;AlMaslum-Sudayr
 4277;4273;sea;4276;-1;-1;-1;-1;Taif-AlKariatan
-4274;394;sea;2334;-1;-1;-1;-1;Sudayr-Qatif
-2337;2338;sea;2334;-1;-1;-1;-1;Buraydah-Hafar
-2339;2347;sea;2334;-1;-1;-1;-1;Yabrin-Hofuf
+4274;5232;sea;5220;-1;-1;-1;-1;Sudayr-Jarrarah
+5224;2338;sea;5220;-1;-1;-1;-1;Mashdubah-Hafar
+2338;5232;sea;5220;-1;-1;-1;-1;Hafar-Jarrarh
+5232;5234;sea;5220;-1;-1;-1;-1;Jarrarh-AlUyaynah
+392;5235;sea;5220;-1;-1;-1;-1;AlArid-Khurays
+5235;5234;sea;5220;-1;-1;-1;-1;Khurays-AlUyaynah
+5235;2347;sea;5220;-1;-1;-1;-1;Khurays-Hofuf
+2339;2347;sea;5220;-1;-1;-1;-1;Yabrin-Hofuf
 2339;404;sea;1779;-1;-1;-1;-1;Yabrin-Liwa
 2335;2336;sea;1779;-1;-1;-1;-1;Dawasir-Aflaj
 2335;2332;sea;4276;-1;-1;-1;-1;Dawasir-Turbah
 2335;386;sea;1779;-1;-1;-1;-1;Dawasir-Bishah
 2335;391;sea;1779;-1;-1;-1;-1;Dawasir-Najran
 2335;4282;sea;1779;-1;-1;-1;-1;Dawasir-Sahda
+4477;561;sea;1343;-1;-1;-1;-1;Satgaon-BengalDelta
+4475;564;sea;1343;-1;-1;-1;-1;Fathabad-Dhaka
 1220;1221;sea;1795;3290;924;3279;898;Bayuda-ElObeid
 1234;2323;sea;1795;-1;-1;-1;-1;QuasrIbrim-SahraAnNubyah
 2323;1229;sea;1795;-1;-1;-1;-1;SahraAnNubyah-Berber
@@ -38,10 +66,42 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 2114;723;sea;5092;-1;-1;-1;-1;Kuowotu-Alahumaqi
 2145;5115;sea;1372;-1;-1;-1;-1;Zhanjiang-Nantong
 96;4383;sea;1269;-1;-1;-1;-1;Zeeland-DenHaag
-911;1001;sea;1663;-1;-1;-1;-1;Baawitigon-Marameg
+4257;4256;sea;2425;-1;-1;-1;-1;Mezen-Solvychegodsk
+1069;2445;sea;1781;-1;-1;-1;-1;Surgut-Mangazea
+2428;1071;sea;1781;-1;-1;-1;-1;Yugan-Tara
+2428;2429;sea;1781;-1;-1;-1;-1;Yugan-Variegansk
+2445;2430;sea;1781;-1;-1;-1;-1;Mangazea-Troitskiy
+1070;2429;sea;1781;-1;-1;-1;-1;Narim-Variegansk
+1061;2431;sea;1781;-1;-1;-1;-1;Siberian-Pass
+1059;2442;sea;1782;-1;-1;-1;-1;Siberian-Pass
+1054;2437;sea;1782;-1;-1;-1;-1;Siberian-Pass
+2435;2437;sea;1782;-1;-1;-1;-1;Siberian-Pass
+2438;2437;sea;1782;-1;-1;-1;-1;Siberian-Pass
+1045;1046;sea;1783;-1;-1;-1;-1;Siberian-Pass
+1052;1047;sea;1783;-1;-1;-1;-1;Siberian-Pass
+1042;1039;sea;1783;-1;-1;-1;-1;Siberian-Pass
+1039;1040;sea;1783;-1;-1;-1;-1;Siberian-Pass
+1040;1044;sea;1783;-1;-1;-1;-1;Siberian-Pass
+2439;1039;sea;1783;-1;-1;-1;-1;Siberian-Pass
+2439;1040;sea;1783;-1;-1;-1;-1;Siberian-Pass
+1037;1041;sea;1783;-1;-1;-1;-1;Siberian-Pass
+1037;1038;sea;1783;-1;-1;-1;-1;Siberian-Pass
+1038;1035;sea;1783;-1;-1;-1;-1;Siberian-Pass
+1038;2440;sea;1783;-1;-1;-1;-1;Siberian-Pass
 2413;2414;sea;5203;-1;-1;-1;-1;Tyn-Azaraba
 288;2414;sea;5203;-1;-1;-1;-1;LowerDon-Azaraba
-288;468;sea;5203;-1;-1;-1;-1;LowerDon-Manych													   
+288;468;sea;5203;-1;-1;-1;-1;LowerDon-Manych
+2014;4884;sea;1507;-1;-1;-1;-1;Natchitoches-Houma
+2247;1129;sea;1793;-1;-1;-1;-1;Hodh-Azwad
+1129;1130;sea;1793;-1;-1;-1;-1;Azwad-Tadmekka
+1129;1128;sea;1793;-1;-1;-1;-1;Azwad-Taudeni
+1130;2271;sea;1794;-1;-1;-1;-1;Tadmekka-Azawagh
+2274;2275;sea;1794;-1;-1;-1;-1;Air-Tenere
+2274;2277;sea;1795;-1;-1;-1;-1;Air-Kawar
+2275;2277;sea;1795;-1;-1;-1;-1;Kawar-Tenere
+2475;2277;sea;1795;-1;-1;-1;-1;Djado-Kawar
+2277;2284;sea;1795;-1;-1;-1;-1;Kawar-Manga
+2277;1158;sea;1795;-1;-1;-1;-1;Kawar-Kanem													   
 
 5209;115;sea;1298;-1;-1;-1;-1;Jutland-Jutland
 
@@ -70,21 +130,21 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 4560;333;sea;1295;-1;-1;-1;-1;Ibiza-Majorca
 366;4565;sea;1471;-1;-1;-1;-1;Canaries
 4963;4385;sea;1272;-1;-1;-1;-1;Channel
-6;12;sea;1258;3008;1633;3000;1630;Sk�ne-Sjaelland
+6;12;sea;1258;3008;1633;3000;1630;Skane-Sjaelland
 14;4142;sea;1258;2965;1635;2963;1641;Fyn-Aarhus
 14;4149;sea;1258;-1;-1;-1;-1;Fyn-Kolding
 14;1983;sea;1258;2975;1618;2978;1619;Fyn-Lolland
 123;124;sea;1307;3050;1286;3045;1284;Calabria-Messina
 151;316;sea;1320;3261;1343;3258;1344;Thrace-Bithynia
 911;945;sea;1662;1479;1656;1478;1650;Menominee-Michigan
-1;1930;sea;1928;3099;1736;3111;1740;Stockholm-�land
-1930;27;sea;1253;-1;-1;-1;-1;�land-Finland
+1;1930;sea;1928;3099;1736;3111;1740;Stockholm-Aland
+1930;27;sea;1253;-1;-1;-1;-1;Aland-Finland
 142;144;sea;1311;3115;1314;-1;-1;Janina-Corfu
 4699;1773;sea;1312;3141;1293;3141;1289;Janina-Achaea
 146;164;sea;1319;-1;-1;-1;-1;Athens-Naxos
 4779;2296;sea;1320;3229;1332;3228;1335;Gallipoli-Biga
-5169;253;sea;1283;2715;1683;2705;1688;Sutherland-Western Isles
-4364;253;sea;1283;-1;-1;-1;-1;Inner Hebrides-Outer Hebrides
+5169;253;sea;1283;2715;1683;2705;1688;Sutherland-WesternIsles
+4364;253;sea;1283;-1;-1;-1;-1;Inner Hebrides-OuterHebrides
 4364;5168;sea;1283;-1;-1;-1;-1;Inner Hebrides-Sutherland
 4364;4363;sea;1283;2718;1654;2721;1655;Inner Hebrides-Argyll
 4110;369;sea;1282;2757;1705;2757;1710;Sutherland-Orkney
@@ -129,9 +189,9 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 2576;2578;sea;1490;-1;-1;-1;-1;Mingan-Anticosti
 249;4121;sea;1284;-1;-1;-1;-1;Ayrshire-Ulster
 536;4408;sea;5342;-1;-1;-1;-1;Madurai-Salavata
-2803;502;sea;1522;-1;-1;-1;-1;Orinoco Delta-Trinidad
-500;499;sea;1522;-1;-1;-1;-1;St Vincent-St Lucia
-499;498;sea;1523;-1;-1;-1;-1;St Lucia-Martinique
+2803;502;sea;1522;-1;-1;-1;-1;OrinocoDelta-Trinidad
+500;499;sea;1522;-1;-1;-1;-1;StVincent-StLucia
+499;498;sea;1523;-1;-1;-1;-1;StLucia-Martinique
 498;497;sea;1523;-1;-1;-1;-1;Martinique-Dominica
 496;495;sea;1523;-1;-1;-1;-1;Guadalupe-Antigua
 495;494;sea;1523;-1;-1;-1;-1;Antigua-St Kits
@@ -154,41 +214,41 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;Comment
 2954;353;sea;1305;2973;1210;2972;1208;Djerba-Tataouine
 431;2999;sea;1334;3693;1091;3689;1089;Mogostan-Hormuz
 398;2999;sea;1334;-1;-1;-1;-1;Qawasim-Hormuz
-146;3003;sea;1319;3174;1294;3175;1294;Athens - Euboea
-3003;164;sea;1319;3190;1287;3191;1286;Euboea - Cyclades
-31;4152;lake;4139;3232;1827;3235;1835;Savolax - Kuusamo
+146;3003;sea;1319;3174;1294;3175;1294;Athens-Euboea
+3003;164;sea;1319;3190;1287;3191;1286;Euboea-Cyclades
+31;4152;lake;4139;3232;1827;3235;1835;Savolax-Kuusamo
 1751;226;sea;1293;-1;-1;-1;-1;Ceuta-Gibraltar
 4353;4352;sea;1397;-1;-1;-1;-1;Leyte-Cebu
 4351;4352;sea;1397;-1;-1;-1;-1;Buglas-Cebu
 4699;4698;sea;1312;-1;-1;-1;-1;Arta-Cephalonia
-4745;47;sea;1257;3013;1607;3012;1606;R�gen-Stralsund
+4745;47;sea;1257;3013;1607;3012;1606;Rugen-Stralsund
 2994;48;sea;1257;-1;-1;-1;-1;Wolgast-Kolberg
 2728;4846;sea;1408;-1;-1;-1;-1;Tiwi-Woolna
 1240;4934;sea;1697;-1;-1;-1;-1;Hawaii-Maui
 4934;4935;sea;1697;-1;-1;-1;-1;Maui-Oahu
 4935;4936;sea;1697;-1;-1;-1;-1;Oahu-Kauai
 4938;4937;sea;1431;-1;-1;-1;-1;Vanua Levu-Lau
-4937;1242;sea;1431;-1;-1;-1;-1;Lau-Viti Levu
-1242;4938;sea;1431;-1;-1;-1;-1;Vitu Levu-Vanua Levu
+4937;1242;sea;1431;-1;-1;-1;-1;Lau-VitiLevu
+1242;4938;sea;1431;-1;-1;-1;-1;VituLevu-VanuaLevu
 1087;4869;sea;1414;-1;-1;-1;-1;Wurundjeri-Peerapper
 631;627;sea;1354;-1;-1;-1;-1;Bali-Blambangan
 979;2611;sea;1680;-1;-1;-1;-1;Unangan-Kodiak
 496;497;sea;1523;-1;-1;-1;-1;Guadelupe-Dominica
 5363;4410;sea;1340;-1;-1;-1;-1;Kumaravai-Kumari
-5360;5361;sea;5204;-1;-1;-1;-1;Saint Brandon-Saya de Malha
-5361;5362;sea;5204;-1;-1;-1;-1;Saya de Malha-Coetivy
+5360;5361;sea;5204;-1;-1;-1;-1;SaintBrandon-SayadeMalha
+5361;5362;sea;5204;-1;-1;-1;-1;SayadeMalha-Coetivy
 2323;1234;sea;1795;-1;-1;-1;-1;Africa-Africaa
 2323;1229;sea;1795;-1;-1;-1;-1;Africa-Afrrica
-4484;5244;sea;5236;-1;-1;-1;-1;Lemuria-Lemuria
-5245;5246;sea;5212;-1;-1;-1;-1;Lemuria-Lemuria
-5250;5252;sea;5238;-1;-1;-1;-1;Lemuria-Lemuria
-5251;5255;sea;5240;-1;-1;-1;-1;Lemuria-Lemuria
-5252;5253;sea;5238;-1;-1;-1;-1;Lemuria-Lemuria
-5258;5259;sea;5239;-1;-1;-1;-1;Lemuria-Lemuria
-5260;5261;sea;5238;-1;-1;-1;-1;Lemuria-Lemuria
+4484;5421;sea;5413;-1;-1;-1;-1;Lemuria-Lemuria
+5422;5423;sea;5389;-1;-1;-1;-1;Lemuria-Lemuria
+5427;5252;sea;5415;-1;-1;-1;-1;Lemuria-Lemuria
+5251;5255;sea;5417;-1;-1;-1;-1;Lemuria-Lemuria
+5252;5253;sea;5415;-1;-1;-1;-1;Lemuria-Lemuria
+5258;5259;sea;5416;-1;-1;-1;-1;Lemuria-Lemuria
+5260;5261;sea;5415;-1;-1;-1;-1;Lemuria-Lemuria
 720;4669;sea;5381;-1;-1;-1;-1;Gobi-Gobi
 4221;4669;sea;5381;-1;-1;-1;-1;Gobi-Gobi
 4677;720;sea;5381;-1;-1;-1;-1;Gobi-Gobi
 4677;4221;sea;5381;-1;-1;-1;-1;Gobi-Gobi
 2193;4677;sea;5381;-1;-1;-1;-1;Gobi-Gobi
--1;-1;;-1;-1;-1;-1;-1;-1;
+-1;-1;;-1;-1;-1;-1;-1;
