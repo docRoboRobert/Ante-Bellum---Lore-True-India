@@ -483,6 +483,12 @@ ab_iranian_tech_group_discover_provinces_effect = {
 		hindusthan_region = {
 			undiscover_country = PREV
 		}
+		510 = {
+			undiscover_country = PREV
+		}
+		4484 = {
+			undiscover_country = PREV
+		}
 	}
 	if = {
 		limit = {

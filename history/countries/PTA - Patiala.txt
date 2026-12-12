@@ -7,7 +7,7 @@ religion = sunni
 religious_school = hanafi_school
 capital = 510 # Sirhind
 
-1763.1.1 = {
+1444.1.1 = {
 	monarch = {
 		name = "Ala Singh"
 		dynasty = "Phulkian"
@@ -17,7 +17,7 @@ capital = 510 # Sirhind
 	}
 }
 
-1763.1.1 = {
+1444.1.1 = {
 	heir = {
 		name = "Amar"
 		monarch_name = "Amar Singh"

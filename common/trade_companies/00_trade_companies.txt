@@ -868,7 +868,7 @@ trade_company_alexandria = {
 		1234 2322 2323 #lower_nubia_area
 		364 379 1854 #palestine_area
 		384 2329 2330 #medina_area
-		383 2328 4268 4269 #tabuk_area
+		383 4268 4269 #tabuk_area
 		385 2331 2332 4277 4278 #mecca_area
 		380 381 2327
 		365 2315 2320 2321 #gulf_of_arabia_area

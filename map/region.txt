@@ -226,7 +226,6 @@ baltic_region = {
 		curonia_area
 		west_prussia_area
 		east_prussia_area
-		pomerelia_area
 		samogitia_area
 	}
 }
@@ -338,6 +337,7 @@ maghreb_region = {
 		tripolitania_area
 		barbary_coast_area
 		macaronesia_area
+		northwest_sahara_area
 	}
 }
 
@@ -503,6 +503,7 @@ sahel_region = {
 		saharan_oases
 		sudan_area
 		chad_area
+		western_saharan_oases
 	}
 	monsoon = {
 		00.06.01
@@ -1488,6 +1489,7 @@ mediterrenean_region = {
 		eastern_mediterrenean_area
 		western_mediterrenean_area
 		black_sea_area
+		navigable_caspian_sea_area
 	}
 }
 

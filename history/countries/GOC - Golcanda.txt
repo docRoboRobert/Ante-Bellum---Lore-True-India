@@ -15,11 +15,11 @@ fixed_capital = 542 # Cannot move capital away from this province & no power cos
 		ADM = 5
 		MIL = 6
 	}
-	government_rank = 1
+	set_government_rank = 1
 }
 
 1518.1.1 = {
-	government_rank = 2
+	set_government_rank = 2
 }
 
 1520.12.18 = {

@@ -9,7 +9,7 @@ religious_school = jafari_school
 
 # Nawabs of Awadh/Oudh
 
-1724.10.9 = {
+1444.10.9 = {
 	monarch = {
 		name = "Muhammad Sa'adat Khan"
 		dynasty = "Awadhi"
@@ -19,7 +19,7 @@ religious_school = jafari_school
 	}
 }
 
-1724.10.9 = {
+1444.10.9 = {
 	heir = {
 		name = "Muhammad Muqim"
 		monarch_name = "Muhammad Safdar Jang"

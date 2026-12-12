@@ -1074,11 +1074,11 @@ holstein_area = { #3
 }
 
 lower_saxony_area = { #4
-	44 53 1857 4772
+	44 53 1857 4772 45
 }
 
 mecklenburg_area = { #5
-	45 46 2996 4749 4786
+	46 2996 4749 4786
 }
 
 ########################################
@@ -1422,6 +1422,10 @@ saharan_oases = {
 	4983 4984 4985 4986
 }
 
+western_saharan_oases = {
+	5246 5247 5248
+}
+
 vostani_area = { #3 #Middle Egypt
 	359 2317 4318
 }
@@ -1472,10 +1476,6 @@ ouled_nail_area = { #3
 
 north_saharan_area = { #5
 	352 2450 2456 2457 2472 5242
-}
-
-western_saharan_oases = { #3
-	5246 5247 5248
 }
 
 tafilalt_area = { #3
@@ -3982,14 +3982,6 @@ east_altishahr_area = {
 
 }
 
-amnok_area = {
-
-}
-
-north_korea_area = {
-
-}
-
 hejaz_area = {
 
 }
@@ -3999,10 +3991,6 @@ sarat_area = {
 }
 
 ad_dahna_area = {
-}
-
-najd_area = {
-
 }
 
 northern_england_area = {
@@ -4041,8 +4029,6 @@ gujarat_area = { }
 
 central_doab_area = {
 }
-
-nepalese_area = { }
 
 pomerelia_area = { }
 

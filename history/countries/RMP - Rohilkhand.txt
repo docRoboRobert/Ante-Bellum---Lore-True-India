@@ -6,7 +6,7 @@ religion = shiite
 capital = 2061 # Rohilkhand / Katehar
 religious_school = ismaili_school
 
-1719.1.1 = {
+1444.1.1 = {
 	monarch = {
 		name = "Ali Muhammad Khan"
 		dynasty = "Rohilla"
@@ -16,7 +16,7 @@ religious_school = ismaili_school
 	}
 }
 
-1719.1.1 = {
+1444.1.1 = {
 	heir = {
 		name = "Hafiz"
 		monarch_name = "Hafiz Rahmat Khan"

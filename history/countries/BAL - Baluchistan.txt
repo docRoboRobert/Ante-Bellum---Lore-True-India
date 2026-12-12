@@ -44,7 +44,7 @@ capital = 577	# Quetta
 	}
 }
 
-1547.1.1 = { capital = 576 } # Kalat
+#1547.1.1 = { capital = 576 } # Kalat
 
 1565.1.1 = { 
 	monarch = {

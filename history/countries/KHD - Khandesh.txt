@@ -5,7 +5,7 @@ technology_group = indian
 religion = hinduism
 primary_culture = marathi
 capital = 4434
-fixed_capital = 527
+#fixed_capital = 527
 
 
 1399.1.1 = {

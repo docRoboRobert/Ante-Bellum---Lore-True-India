@@ -5,7 +5,7 @@ primary_culture = kannada
 religion = hinduism
 technology_group = indian
 capital = 4421	# Seringapatam
-fixed_capital = 533 # Cannot move capital away from this province & no power cost to move to it
+#fixed_capital = 533 # Cannot move capital away from this province & no power cost to move to it
 
 
 1399.1.1 = {
